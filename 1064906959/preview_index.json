@@ -1,7 +1,7 @@
 {
   "qq_number": "2047817721",
   "group_number": "1064906959",
-  "updated_at": "2026-10-03T10:06:08+00:00",
+  "updated_at": "2026-11-03T09:23:00+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -783,6 +783,13 @@
       "thumb": "月咏歌呗.bdi_py_26_light_thumb.png",
       "full": "月咏歌呗.bdi_py_26_light_thumb.png",
       "file_id": "20efe925e2f4d4cba330c0948946b5af"
+    },
+    {
+      "name": "真的不再依赖哥哥吗",
+      "file": "我不想面对没有你的世界c.bds",
+      "thumb": "我不想面对没有你的世界c.bds_py_26_light_thumb.png",
+      "full": "我不想面对没有你的世界c.bds_py_26_light_thumb.png",
+      "file_id": "4c11a2ad375a89508963802aa5d8560e"
     }
   ]
 }
