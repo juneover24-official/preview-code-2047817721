@@ -1,7 +1,7 @@
 {
   "qq_number": "2047817721",
   "group_number": "1064906959",
-  "updated_at": "2026-11-12T06:28:38+00:00",
+  "updated_at": "2026-11-12T06:33:51+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -804,6 +804,13 @@
       "thumb": "月华辉映之刻彩闷.bdi_py_26_light_thumb.png",
       "full": "月华辉映之刻彩闷.bdi_py_26_light_thumb.png",
       "file_id": "80ad8b9dc355ef4e6c4a26170d9baa40"
+    },
+    {
+      "name": "好想為你擋住這世上所有的壞",
+      "file": "好想為你擋住這世上所有的壞c.bdi",
+      "thumb": "好想為你擋住這世上所有的壞c.bdi_py_26_light_thumb.png",
+      "full": "好想為你擋住這世上所有的壞c.bdi_py_26_light_thumb.png",
+      "file_id": "d4f73399036b956180e77d56a22553bf"
     }
   ]
 }
