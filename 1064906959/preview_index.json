@@ -1,7 +1,7 @@
 {
   "qq_number": "2047817721",
   "group_number": "1064906959",
-  "updated_at": "2026-11-03T09:23:00+00:00",
+  "updated_at": "2026-11-12T06:26:52+00:00",
   "skins": [
     {
       "name": "乐妍贴纸底包1",
@@ -790,6 +790,13 @@
       "thumb": "我不想面对没有你的世界c.bds_py_26_light_thumb.png",
       "full": "我不想面对没有你的世界c.bds_py_26_light_thumb.png",
       "file_id": "4c11a2ad375a89508963802aa5d8560e"
+    },
+    {
+      "name": "月华辉映之刻",
+      "file": "月华辉映之刻彩脆.bdi",
+      "thumb": "月华辉映之刻彩脆.bdi_py_26_light_thumb.png",
+      "full": "月华辉映之刻彩脆.bdi_py_26_light_thumb.png",
+      "file_id": "a7549898d487f438930509d34e2cd58e"
     }
   ]
 }
